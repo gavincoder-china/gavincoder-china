@@ -14,7 +14,7 @@
 # Gavin Zhu · 朱明雄
 
 - 🎓 **PhD Research · AI for Science**  
-  <sub>中国科学院大学（UCAS）· 上海师范大学 ｜ University of Chinese Academy of Sciences (UCAS) · CAS & Shanghai Normal University</sub>
+  <sub>中国科学院大学（UCAS）· 上海师范大学 ｜ University of Chinese Academy of Sciences (UCAS) & Shanghai Normal University</sub>
 - 🚀 **Founder, [Guoke Zhifei · 国科智飞](https://www.guokezhifei.com/)**  
   <sub>Applied AI for SMBs · 中小企业业务流程改造与 Agent 落地</sub>
 
