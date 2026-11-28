@@ -30,4 +30,4 @@ RNA-seq analysis (HISAT2, TAIR10 / Araport11, public data from ENA/SRA) · motif
 
 ### Contact
 
-xunyegege@gmail.com · [Yuque](https://www.yuque.com/gavincoder) · [cnblogs](https://www.cnblogs.com/gavin-coder/)
+[gavincoder@163.com](mailto:gavincoder@163.com)
