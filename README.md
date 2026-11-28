@@ -8,6 +8,7 @@
   <a href="mailto:zhumingxiong23@mails.ucas.ac.cn"><img src="https://img.shields.io/badge/UCAS-zhumingxiong23%40mails.ucas.ac.cn-14532d?style=flat-square&logo=maildotru&logoColor=white"/></a>
   <a href="mailto:gavincoder@163.com"><img src="https://img.shields.io/badge/Email-gavincoder%40163.com-1f6f5c?style=flat-square&logo=maildotru&logoColor=white"/></a>
   <a href="https://www.guokezhifei.com/"><img src="https://img.shields.io/badge/%E5%9B%BD%E7%A7%91%E6%99%BA%E9%A3%9E-guokezhifei.com-1e3a5f?style=flat-square"/></a>
+  <a href="https://x.com/gavincoders"><img src="https://img.shields.io/badge/X-%40gavincoders-111111?style=flat-square&logo=x&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=gavincoder-china&style=flat-square&color=2e8b57&label=Profile+views"/>
 </p>
 
@@ -73,6 +74,6 @@
 
 ## Contact
 
-[zhumingxiong23@mails.ucas.ac.cn](mailto:zhumingxiong23@mails.ucas.ac.cn) · [gavincoder@163.com](mailto:gavincoder@163.com) · [国科智飞](https://www.guokezhifei.com/)
+[zhumingxiong23@mails.ucas.ac.cn](mailto:zhumingxiong23@mails.ucas.ac.cn) · [gavincoder@163.com](mailto:gavincoder@163.com) · [X (@gavincoders)](https://x.com/gavincoders) · [国科智飞](https://www.guokezhifei.com/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6f5c,50:14532d,100:0b3d2e&height=110&section=footer" width="100%"/>
