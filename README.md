@@ -14,6 +14,8 @@
 # Gavin Zhu · 朱明雄
 
 **PhD Research · AI for Science**  
+University of Chinese Academy of Sciences (UCAS) · Chinese Academy of Sciences & Shanghai Normal University  
+中国科学院大学（UCAS）· 中国科学院 · 上海师范大学  
 **Founder, [Guoke Zhifei](https://www.guokezhifei.com/)**
 
 I work on one question across two settings: how expert judgment — which data to trust, which method fits, why a result fails — can be made explicit, tested, and reused. In the lab, I distill how scientists reason about data into models and reproducible workflows. In small and midsize businesses, I turn manual operational checks into systems built on the software and data they already use.
