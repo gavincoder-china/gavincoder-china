@@ -13,10 +13,10 @@
 
 # Gavin Zhu · 朱明雄
 
-**PhD Research · AI for Science**  
-University of Chinese Academy of Sciences (UCAS) · Chinese Academy of Sciences & Shanghai Normal University  
-中国科学院大学（UCAS）· 中国科学院 · 上海师范大学  
-**Founder, [Guoke Zhifei](https://www.guokezhifei.com/)**
+- 🎓 **PhD Research · AI for Science**  
+  <sub>中国科学院大学（UCAS）· 中国科学院 · 上海师范大学 ｜ University of Chinese Academy of Sciences (UCAS) · CAS & Shanghai Normal University</sub>
+- 🚀 **Founder, [Guoke Zhifei · 国科智飞](https://www.guokezhifei.com/)**  
+  <sub>Applied AI for SMBs · 中小企业业务流程改造与 Agent 落地</sub>
 
 > **核心母题：** 如何把专家的经验判断，变成可执行、可检验、可复用的系统——让关键经验沉淀为组织可持续使用的能力，而不是绑定在某一个人身上。
 >
