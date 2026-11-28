@@ -30,11 +30,8 @@ I study RNA splicing regulation in *Arabidopsis* with computational methods, and
 | **plant-katmap** | Position-dependent splicing activity maps and motif database for *Arabidopsis* and other plants | In preparation |
 | **chloroplast-3d** | 3D chloroplast detection and tracking in whole leaves from confocal OIR Z-stacks | In preparation |
 | **bioagent** | Expert-method distillation and research-agent collaboration | In preparation |
-
-<p align="center">
-  <a href="https://github.com/gavincoder-china/LLM_Learning_Database"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gavincoder-china&repo=LLM_Learning_Database&theme=tokyonight&title_color=3fb950&icon_color=3fb950&hide_border=true&description_lines_count=1" /></a>
-  <a href="https://github.com/gavincoder-china/fileflow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gavincoder-china&repo=fileflow&theme=tokyonight&title_color=3fb950&icon_color=3fb950&hide_border=true&description_lines_count=1" /></a>
-</p>
+| [**FileFlow**](https://github.com/gavincoder-china/fileflow) | Native macOS knowledge manager for research files (PARA method, semantic search) | Open source |
+| [**LLM_Learning_Database**](https://github.com/gavincoder-china/LLM_Learning_Database) | Chinese learning resources on large language models (400+ stars) | Open source |
 
 ### 🛠 Methods & tools
 
