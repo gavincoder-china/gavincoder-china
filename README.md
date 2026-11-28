@@ -32,8 +32,8 @@ I study RNA splicing regulation in *Arabidopsis* with computational methods, and
 | **bioagent** | Expert-method distillation and research-agent collaboration | In preparation |
 
 <p align="center">
-  <a href="https://github.com/gavincoder-china/LLM_Learning_Database"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gavincoder-china&repo=LLM_Learning_Database&theme=tokyonight&title_color=3fb950&icon_color=3fb950&hide_border=true" /></a>
-  <a href="https://github.com/gavincoder-china/fileflow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gavincoder-china&repo=fileflow&theme=tokyonight&title_color=3fb950&icon_color=3fb950&hide_border=true" /></a>
+  <a href="https://github.com/gavincoder-china/LLM_Learning_Database"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gavincoder-china&repo=LLM_Learning_Database&theme=tokyonight&title_color=3fb950&icon_color=3fb950&hide_border=true&description_lines_count=1" /></a>
+  <a href="https://github.com/gavincoder-china/fileflow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gavincoder-china&repo=fileflow&theme=tokyonight&title_color=3fb950&icon_color=3fb950&hide_border=true&description_lines_count=1" /></a>
 </p>
 
 ### 🛠 Methods & tools
@@ -47,8 +47,7 @@ RNA-seq analysis (HISAT2, TAIR10 / Araport11, ENA/SRA) · motif modeling · conf
 ### 📊 GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gavincoder-china&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&title_color=3fb950&icon_color=3fb950&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gavincoder-china&layout=compact&langs_count=6&theme=tokyonight&title_color=3fb950&hide_border=true&exclude_repo=Gavin-note,Go_Road,Heart-Mind-Home,JavaScript_Smart_Data,New-JavaScript-in-2019,Prompt-Manager,SPA_MALL,SpringCloud-Template,Super-practical-css-code-snippet-refactoring,Super-practical-javascript-code-snippet-refactoring,Super-practical-jquery-code-snippet-refactoring,WeChat_Road,data_structure_java,ifupan,javascript_From-zero-to-one,picgo_repo,springboot-redis-queue,xunyegege.github.io,yivue" />
+  <img src="https://github-readme-stats.vercel.app/api?username=gavincoder-china&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&title_color=3fb950&icon_color=3fb950&hide_border=true" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6f5c,50:14532d,100:0b3d2e&height=110&section=footer" width="100%"/>
