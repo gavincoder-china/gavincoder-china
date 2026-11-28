@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3d2e,50:14532d,100:1f6f5c&height=210&section=header&text=Gavin%20Zhu&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=PhD%20Research%20%C2%B7%20AI%20for%20Science%20%7C%20Founder,%20Guoke%20Zhifei&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3d2e,50:14532d,100:1f6f5c&height=210&section=header&text=Gavin&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=PhD%20Research%20%C2%B7%20AI%20for%20Science%20%7C%20Founder,%20Guoke%20Zhifei&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1400&color=2E8B57&center=true&vCenter=true&width=700&lines=Distilling+expert+judgment+into+verifiable+systems;Decoding+RNA+splicing+regulation+in+Arabidopsis;3D+chloroplast+counting+from+confocal+Z-stacks;Applied+AI+workflows+for+small+%26+midsize+businesses" alt="Typing SVG"/>
@@ -12,7 +12,7 @@
   <img src="https://komarev.com/ghpvc/?username=gavincoder-china&style=flat-square&color=2e8b57&label=Profile+views"/>
 </p>
 
-# Gavin Zhu · 朱明雄
+# Gavin
 
 - 🎓 **PhD Research · AI for Science**  
   <sub>中国科学院大学（UCAS）· 上海师范大学 ｜ University of Chinese Academy of Sciences (UCAS) & Shanghai Normal University</sub>
