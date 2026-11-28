@@ -54,7 +54,6 @@ University of Chinese Academy of Sciences (UCAS) · Chinese Academy of Sciences 
       <h4>🚀 官网产品与落地场景</h4>
       <ul>
         <li><strong>FreeBoss：</strong>面向小工厂老板的个人 AI 助理与现场监管方案</li>
-        <li><strong>BioClaw：</strong>Socrates IV · 项目化的生命科学分析工作台（本地/私有化）</li>
         <li><strong>科研线索：</strong>Socrates IV · 从文献找到可跟进的课题组与商机</li>
         <li><strong>OCR AI 数据智能分析：</strong>企业级文档理解 · AI-Ready 结构化数据</li>
         <li><strong>GMS 客户增长管理系统：</strong>AI 驱动的客户增长闭环</li>
