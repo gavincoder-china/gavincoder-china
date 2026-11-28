@@ -62,13 +62,7 @@ I work on one question across two settings: how expert judgment — which data t
 
 我的做法是先做深、再抽象：把单个企业的真实问题彻底解决，再从交付中沉淀出可复用组件。业务规则留在客户自己的流程里，经验真正成为企业的资产。
 
-## Selected Work
-
-- [FileFlow](https://github.com/gavincoder-china/fileflow) · 基于 Swift 的 macOS 文件组织与检索工具
-- [LLM Learning Database](https://github.com/gavincoder-china/LLM_Learning_Database) · 中文大语言模型学习资料（400+ Stars）
-- [Research Automation Notes](https://www.guokezhifei.com/knowledge/research-automation-open-source-projects) · 科研自动化开源工具及其适用边界的梳理
-
-### 即将开源
+## 即将开源
 
 | Project | Description | Status |
 |---|---|---|
